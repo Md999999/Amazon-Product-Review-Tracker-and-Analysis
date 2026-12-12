@@ -1,6 +1,6 @@
 # Amazon-Product-Review-Tracker-and-Analysis
 
-Developed an AI-powered sentiment analysis dashboard that automates the processing of 500,000+ Amazon reviews to identify customer satisfaction trends and product pain points.
+Developed an AI-powered sentiment analysis dashboard that loads the full Amazon reviews dataset (500,000+ reviews) and analyses a random sample of 500 to 5,000 reviews, chosen with a slider, to identify customer satisfaction trends and product pain points.
 The link to the Dataset: https://www.kaggle.com/datasets/arhamrumi/amazon-product-reviews
 
 Project Overview
